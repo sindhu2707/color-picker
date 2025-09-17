@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/color-picker/static/css/main.1174aefb.css",
+    "main.js": "/color-picker/static/js/main.07541ee1.js",
+    "index.html": "/color-picker/index.html",
+    "main.1174aefb.css.map": "/color-picker/static/css/main.1174aefb.css.map",
+    "main.07541ee1.js.map": "/color-picker/static/js/main.07541ee1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1174aefb.css",
+    "static/js/main.07541ee1.js"
+  ]
+}
